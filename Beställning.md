@@ -13,9 +13,9 @@ nå nya kunder och skaffa en webbplats. Det
 ska också̊finnas online-beställning av
 livsmedel för hemleverans.
 
-* Bu7ksnamnet är inarbetat och förknippas
+* Butiksnamnet är inarbetat och förknippas
 med kvalitét, så det vill man ha kvar. Han
-vill också aJ 7digare kunder ska känna igen
+vill också att tidigare kunder ska känna igen
 sig och börja handla online.
 
 ### Projektarbete – Hakim Livs
