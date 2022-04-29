@@ -40,9 +40,6 @@ trogna kunder!
 
 * Ni skall utveckla webbshopen enligt hans önskemål
 
-## Beställning 
-
-### Projektarbete – Hakim Livs
 ### Nya Krav
 
 Hakim har under sommaren provkört eran applikation och insett vikten av att ha en säker lösning. För honom är en av de viktigaste sakerna att inte information kommer på villovägar samt att användare enbart får se den information som den är ämnad för.
