@@ -1,7 +1,8 @@
 ## Beställning 
 
-### Introduktion
 ### Projektarbete – Hakim Livs
+### Introduktion
+
 
 
 * Hakim har under drygt 10 år drivit
@@ -19,8 +20,8 @@ med kvalitét, så det vill man ha kvar. Han
 vill också att tidigare kunder ska känna igen
 sig och börja handla online.
 
-### Projektarbete – Hakim Livs
 Beställarens önskemål om webbshopen
+###Krav
 
 * Hakim vill ha en databasdriven och responsiv webbshop som påminner om
 [https://www.matsmart.se](https://www.matsmart.se)
