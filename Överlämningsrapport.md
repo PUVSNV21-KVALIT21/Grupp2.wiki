@@ -1,0 +1,45 @@
+
+### **Om Projektet**
+[Hakimlivs.](https://hakim-livs.azurewebsites.net/) är en användarvänlig E-shop med ett enkelt interface
+som kan användas för att skicka efter/hämta mat-varor som kunden vill ha. Beställningen görs genom ett intuitiv flöde.
+
+### **Byggd i**
+
+### **Användning**
+"Enkel vägledning för användning av siten"
+
+
+Besökaren behöver först registrera ett användarkonto genom följande process.
+
+1. Besökaren trycker på knappen "hantera konto"
+2. Besökaren trycker på "Register as a new user"
+3. Besökaren fyller i formuläret.
+
+Besökaren kan nu lägga beställningar genom följande process
+
+1. Besökaren söker efter en mat-vara genom den manuella "sök-funktionen", "Kategori-menyn" eller via startsidans
+"nyhetsprodukter"
+2. Besökaren tycker på knappen "Köp" vid en vald vara
+3. Besökaren upprepar denna process för alla varor som ska beställas
+4. Besökaren trycker på kanppen "Till Kassan"
+5. Besökaren fyller i leveransalternativ och trycker på knappen "betala"
+
+### **Installation**
+"Steg för steg info om hur man deployar hela siten till en ny server"
+
+## **Azure**
+"Kontaktinfo till den som har Azure-kontot"
+
+Tommy.wikstrom@yh.nackademin.se
+
+## **Lokalt**
+
+## **Github**
+"URL till alla GitHub-Repon (källkoden)"
+
+"Info om hur man deployar koden, dvs beskriv vad Github Action gör. Ange alla nödvändiga inställningar"
+
+## **API**
+"En lista över alla endpoints (API) med exempel"
+
+
