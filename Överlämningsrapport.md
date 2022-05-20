@@ -46,4 +46,30 @@ Tommy.wikstrom@yh.nackademin.se
 ### **API**
 "En lista över alla endpoints (API) med exempel"
 
+api/Products
+Hämtar alla produkter som JSON:
+[{"id":"","name":"string","price":int,"description":"string","category":{"id":"Guid","name":"string","imageLink":"string"},"discount":{},"isNewsProduct":bool,"imgPath":"string"}]
 
+api/Category
+Hämtar alla kategorier som JSON:
+[{"id":"Guid","name":"string","imageLink":"string"}]
+
+api/Category/{category}
+Hämtar vald kategori som JSON:
+[{"id":"Guid","name":"string","imageLink":"string"}]
+
+api/Products/Search/{search}
+Hämtar produkter utefter sökord som JSON:
+[{"id":"","name":"string","price":int,"description":"string","category":{"id":"Guid","name":"string","imageLink":"string"},"discount":{},"isNewsProduct":bool,"imgPath":"string"}]
+
+api/Products/news
+Hämtar alla produkter med isNewsProduct":true som JSON:
+[{"id":"","name":"string","price":int,"description":"string","category":{"id":"Guid","name":"string","imageLink":"string"},"discount":{},"isNewsProduct":bool,"imgPath":"string"}]
+
+api/Products/sort/{value}
+Hämtar valda produkter sorterade efter value som JSON:
+[{"id":"","name":"string","price":int,"description":"string","category":{"id":"Guid","name":"string","imageLink":"string"},"discount":{},"isNewsProduct":bool,"imgPath":"string"}]
+
+/User
+Hämtar information om inloggad användare som JSON:
+[{"addres1":"string","addres2":string,"cart":cart,"email":"string","firstName":"string","lastName":"string","membershipLevel":membershipLevel,"phoneNumber":"string","postArea":"string","postCode":"string","userName":"string","role":string}]
