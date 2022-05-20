@@ -41,7 +41,18 @@ Tommy.wikstrom@yh.nackademin.se
 ### **Github**
 "URL till alla GitHub-Repon (källkoden)"
 
+Produktion:  https://github.com/PUVSNV21-KVALIT21/Grupp2/tree/main
+Testing: https://github.com/PUVSNV21-KVALIT21/Grupp2/tree/test
+Development: https://github.com/PUVSNV21-KVALIT21/Grupp2/tree/dev
+
 "Info om hur man deployar koden, dvs beskriv vad Github Action gör. Ange alla nödvändiga inställningar"
+
+code => dev => test => main
+
+Github Action
+I dev test bygger action i olika miljöer.
+I test kör actions alla tester i projektet och publicerar i testmiljön på Azure.
+I main kör action och publicerar i produktionsmiljön på Azure.
 
 ### **API**
 "En lista över alla endpoints (API) med exempel"
