@@ -8,7 +8,7 @@ som kan användas för att skicka efter/hämta mat-varor som kunden vill ha. Bes
 ## **Användning**
 "Enkel vägledning för användning av siten"
 
-
+**Användare**
 Besökaren behöver först registrera ett användarkonto genom följande process.
 
 1. Besökaren trycker på knappen "hantera konto"
@@ -23,6 +23,10 @@ Besökaren kan nu lägga beställningar genom följande process
 3. Besökaren upprepar denna process för alla varor som ska beställas
 4. Besökaren trycker på kanppen "Till Kassan"
 5. Besökaren fyller i leveransalternativ och trycker på knappen "betala"
+
+**Admin**
+Ett adminkonto har tillgång till adminpanelen. Adminpanelen nås genom att logga in och klicka på knappen "adminsida"
+På adminpanelen så har admin möjlighet att lägga till, ändra samt söka bland de varor som finns i E-butiken.
 
 ## **Installation**
 "Steg för steg info om hur man deployar hela siten till en ny server"
