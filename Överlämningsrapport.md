@@ -30,6 +30,8 @@ På adminpanelen så har admin möjlighet att lägga till, ändra samt söka bla
 
 ## **Installation**
 "Steg för steg info om hur man deployar hela siten till en ny server"
+Välj din host följ deras steg för deployment ändra i actions filerna enligt nya uppgifter.
+För ny databas Ändra ConnectionStrings i appsettings.json och connectionString i Program.cs 
 
 ### **Azure**
 "Kontaktinfo till den som har Azure-kontot"
