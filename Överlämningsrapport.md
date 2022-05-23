@@ -19,9 +19,9 @@ Besökaren kan nu lägga beställningar genom följande process
 
 1. Besökaren söker efter en mat-vara genom den manuella "sök-funktionen", "Kategori-menyn" eller via startsidans
 "nyhetsprodukter"
-2. Besökaren tycker på knappen "Köp" vid en vald vara
+2. Besökaren trycker på knappen "Köp" vid en vald vara
 3. Besökaren upprepar denna process för alla varor som ska beställas
-4. Besökaren trycker på kanppen "Till Kassan"
+4. Besökaren trycker på knappen "Till Kassan"
 5. Besökaren fyller i leveransalternativ och trycker på knappen "betala"
 
 **Admin**
